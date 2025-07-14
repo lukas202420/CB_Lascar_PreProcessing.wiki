@@ -37,6 +37,8 @@ Download them as raw files, they will be ready to use in Jupyter Lab right away.
 
 Return to the Jupyter Lab interface where you will:
 - Upload the two scripts in the highest directory ('/' a.k.a 'Jupyter Server Root/')
+- Open both scripts so that their contents appear in the middle of the screen
+- Now, make sure that your kernel, in the top right hand corner of the interface, is set to Python (Pyodide) and that a green check mark appears to the left hand side of it after a few seconds.
 - Create a new folder in the same directory
 - Upload your LASCAR .csv files into the folder you just created
 
