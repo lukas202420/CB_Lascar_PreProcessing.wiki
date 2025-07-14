@@ -1,5 +1,10 @@
 Welcome to the Lahmas Wiki!
 
-If you need to merge LASCAR files together: [[FM - Instructions|LASCAR File Merging]]
+The scripts have been written to run in either Jupyter Lab or Spyder (Python).
 
-If you need to process and plot LASCAR files before submitting them to the website (to come...): [[FP - Instructions|LASCAR File Processing]]
+[[**Jupyter Lab**|Instructions for Jupyter Lab]]
+- Does not require you to install any software or sign in to any account.
+
+[[**Spyder**|Instructions for Spyder]]
+- Requires you to install Spyder (and Anaconda as a launcher -- optional).
+- Easier to change the code if needed.
