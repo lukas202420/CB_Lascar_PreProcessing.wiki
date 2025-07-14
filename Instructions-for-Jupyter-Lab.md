@@ -13,7 +13,7 @@ Good luck.
 
 ## Navigating to Jupyter Lab
 
-Look 'Project Jupyter' up in your browser and click on the home page.
+Look 'Project Jupyter' up in your web browser and click on the home page.
 
 Click 'Try' in the task bar at the top of the page.
 
