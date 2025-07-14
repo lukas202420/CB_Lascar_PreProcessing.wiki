@@ -1,4 +1,4 @@
-Welcome
+Welcome to the Lahmas Wiki!
 
 If you need to merge LASCAR files together: [[FM - Instructions|LASCAR File Merging]]
 
