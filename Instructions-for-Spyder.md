@@ -28,7 +28,7 @@ After choosing the number of files to merge together, the script will need to kn
 
 A file explorer window with the name of Open, will pop up. *Note that sometimes this window will not pop up on your screen but will be hidden behind other opened applications. You can then either move other application windows out of the way or press the keys Alt+Tab (windows) or Command+Tab (mac) and then click on the window labelled Open, as seen in the following image.
 
-<img width="1200" height="400" alt="image" src="https://github.com/user-attachments/assets/ff7c7004-8d70-4bcf-801b-aa87fa7c9aac" />
+<img width="1200" height="350" alt="image" src="https://github.com/user-attachments/assets/ff7c7004-8d70-4bcf-801b-aa87fa7c9aac" />
 
 This process will have to be repeated for every file you want to include.
 
