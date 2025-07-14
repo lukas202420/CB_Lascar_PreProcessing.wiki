@@ -5,6 +5,6 @@ The scripts have been written to run in either Jupyter Lab or Spyder (Python).
 [[**Jupyter Lab**|Instructions for Jupyter Lab]]
 - Does not require you to install any software or sign in to any account.
 
-[[**Spyder**|Instructions for Spyder]]
+[**Spyder**](Instructions for Spyder)
 - Requires you to install Spyder (and Anaconda as a launcher -- optional).
 - Easier to change the code if needed.
