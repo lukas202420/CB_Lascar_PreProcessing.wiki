@@ -64,5 +64,6 @@ You will end up with two folders. One will hold your processed .csv data files a
 
 What you need to do:
 - Start by following the instructions given in cell block #2 (> # Welcome to the Lahmas...)
+- To copy label names with special characters (eg. °C) open the file in 'Editor' and copy paste the label name.
 - Now, from the first cell block, run each cell one by one.
 - You will see that two new folders will appear, this is were all your processed files and plots will end up.
