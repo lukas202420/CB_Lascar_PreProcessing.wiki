@@ -1,4 +1,3 @@
-Welcome to the WIKI page!
 
 If you need to merge LASCAR files together:
 
