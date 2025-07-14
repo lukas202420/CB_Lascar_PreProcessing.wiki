@@ -28,8 +28,8 @@ There are two scripts available: The Mergerer and the Processoror.
 
 You will find these in the repository under the folder named 'up2date'.
 The file names are:
--> !_jupyter_lascar_merger.ipynb
--> !_jupyter_lascar_processor.ipynb
+- '!_jupyter_lascar_merger.ipynb'
+- '!_jupyter_lascar_processor.ipynb'
 
 Download them as raw files, they will be ready to use in Jupyter Lab right away.
 
