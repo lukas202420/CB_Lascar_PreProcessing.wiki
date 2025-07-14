@@ -2,7 +2,7 @@ Welcome to the Lahmas Wiki!
 
 The scripts have been written to run in either Jupyter Lab or Spyder (Python).
 
-[[**Jupyter Lab**|Instructions for Jupyter Lab]]
+[**Jupyter Lab**](https://github.com/lukas202420/CB_Lascar_PreProcessing/wiki/Instructions-for-Jupyter-Lab)
 - Does not require you to install any software or sign in to any account.
 
 [**Spyder**](https://github.com/lukas202420/CB_Lascar_PreProcessing/wiki/Instructions-for-Spyder)
