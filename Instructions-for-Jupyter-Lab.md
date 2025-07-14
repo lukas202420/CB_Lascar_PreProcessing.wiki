@@ -35,7 +35,7 @@ Download them as raw files, they will be ready to use in Jupyter Lab right away.
 
 ## Uploading the Scripts & Data
 
-Return to the Jupyter Lab where you will:
+Return to the Jupyter Lab interface where you will:
 - Upload the two scripts in the highest directory ('/' a.k.a 'Jupyter Server Root/')
 - Create a new folder in the same directory
 - Upload your LASCAR .csv files into the folder you just created
