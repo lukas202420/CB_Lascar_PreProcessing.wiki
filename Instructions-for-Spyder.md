@@ -1,4 +1,19 @@
-# These are the instructions for Spyder.
+# Instructions
+
+Please read through this instruction page completely and in order.
+
+### If you wish to use Anaconda Navigator
+
+You will need to:
+
+    Navigate to [Anaconda Navigator](https://www.anaconda.com/products/navigator)
+    Download our Jupyter Lab Scripts
+    Upload the scripts and your data into the Jupyter Lab Server
+    Run the Mergerer (optional)
+    Run the Processoror
+
+Good luck.
+
 
 ## Setting up the variables
 
