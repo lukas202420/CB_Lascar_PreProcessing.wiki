@@ -81,4 +81,6 @@ Make sure that all of your .csv files have the same structure and have the same 
 \
 Common issues can be that your .csv file has all variable data saved in the first column and separated by a comma. The scripts won't be able to handle this.\
 \
-A specific recurring issue is that Jupyter Lab converts special characters like the degree symbol (°) into an 'unknown character symbol' (see image below). If this occurs, hover over the .csv file in question and right-click to 'Open With' -> 'Editor'. A text editor will appear and you can copy-paste the label name including the 'unknown character symbol' straight into the script. This will be read properly by the script.
+A specific recurring issue is that Jupyter Lab converts special characters like the degree symbol (°) into an 'unknown character symbol' (see image below). If this occurs, hover over the .csv file in question and right-click to 'Open With' -> 'Editor'. A text editor will appear and you can copy-paste the label name including the 'unknown character symbol' straight into the script. This will be read properly by the script.\
+\
+Ex: Temperature (°C) --> Temperature (�C)
