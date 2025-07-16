@@ -68,6 +68,10 @@ What you need to do:
 - Now, from the first cell block, run each cell one by one.
 - You will see that two new folders will appear, this is were all your processed files and plots will end up.
 
+
+***
+
+
 # Common Issues
 
 ## Kernel Doesn't Start/Interrupts/Crashes
