@@ -11,6 +11,10 @@ You will need to:
 
 Good luck.
 
+
+***
+
+
 ## Navigating to Jupyter Lab
 
 Look 'Project Jupyter' up in your web browser and click on the home page.
