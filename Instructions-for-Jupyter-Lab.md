@@ -42,7 +42,7 @@ Return to the Jupyter Lab interface where you will:
 - Create a new folder in the same directory
 - Upload your LASCAR .csv files into the folder you just created
 
-## The Mergerer
+## The Merger
 
 The purpose of this script is to make the data of a specific station that is broken up over time into one continuous data file.
 It expects .csv files with at least a column denoting the date & time of each data point.
@@ -53,7 +53,7 @@ What you need to do:
 - You will see that a new folder will appear, this is were all your merged files will end up.
 - Repeat the process for each station that you would like to merge files for.
 
-## The Processoror
+## The Processor
 
 The purpose of this script is to do three things:
 1. Clean up your .csv file to have standardized labels
@@ -64,6 +64,21 @@ You will end up with two folders. One will hold your processed .csv data files a
 
 What you need to do:
 - Start by following the instructions given in cell block #2 (> # Welcome to the Lahmas...)
-- To copy label names with special characters (eg. °C) open the file in 'Editor' and copy paste the label name.
+- To copy label names with special characters (eg. °C) right-click the file in and 'Open with' -> 'Editor' and copy paste the label name from the text.
 - Now, from the first cell block, run each cell one by one.
 - You will see that two new folders will appear, this is were all your processed files and plots will end up.
+
+# Common Issues
+
+## Kernel Doesn't Start/Interrupts/Crashes
+There is a circle that is in three states on the top right hand side of the Jupyter Lab interface: green with a checkmark, red with an 'X', and grey/blue spinning. 
+1. The green checkmark means you're good to go. 
+2. The red with an 'X' means that the Kernel crashed and so you need to go into the Kernel settings in the very top taskbar and 'Restart Kernel'. 
+3. The grey/blue spinning loop is normal and is what will show every time you run a block of code. If the spinning loop remains for a longer time than expected, this can be for many reasons and the best option is to try restarting your kernel again. If this still does not work try opening Jupyter Lab in another browser (I have had trouble in Microsoft Edge for example).
+
+## .csv Formatting errors (eg. 'Key Error')
+Make sure that all of your .csv files have the same structure and have the same labels for each column.\
+\
+Common issues can be that your .csv file has all variable data saved in the first column and separated by a comma. The scripts won't be able to handle this.\
+\
+A specific recurring issue is that Jupyter Lab converts special characters like the degree symbol (°) into an 'unknown character symbol' (see image below). If this occurs, hover over the .csv file in question and right-click to 'Open With' -> 'Editor'. A text editor will appear and you can copy-paste the label name including the 'unknown character symbol' straight into the script. This will be read properly by the script.
