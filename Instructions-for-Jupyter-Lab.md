@@ -62,7 +62,7 @@ What you need to do:
 The purpose of this script is to do three things:
 1. Clean up your .csv file to have standardized labels
 2. Correct for a common measuring error in LASCAR data where relative humidity reaches above 100%
-3. Plot average, minimum, and maximum monthly temperature and relative humidity
+3. Plot average, minimum, and maximum monthly temperature and relative humidity based on the time window that you choose.
 
 You will end up with two folders. One will hold your processed .csv data files and the other will hold .png images of the plots.
 
