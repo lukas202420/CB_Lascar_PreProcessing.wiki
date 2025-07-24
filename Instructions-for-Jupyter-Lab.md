@@ -94,3 +94,12 @@ Common issues can be that your .csv file has all variable data saved in the firs
 A specific recurring issue is that Jupyter Lab converts special characters like the degree symbol (°) into an 'unknown character symbol' (see image below). If this occurs, hover over the .csv file in question and right-click to 'Open With' -> 'Editor'. A text editor will appear and you can copy-paste the label name including the 'unknown character symbol' straight into the script. This will be read properly by the script.\
 \
 Ex: Temperature (°C) --> Temperature (�C)
+
+
+***
+
+
+# Last Update
+
+Author: Lukas Lehner
+Date: 7-24-2025
