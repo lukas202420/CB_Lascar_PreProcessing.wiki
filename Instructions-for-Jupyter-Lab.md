@@ -99,7 +99,7 @@ Ex: Temperature (°C) --> Temperature (�C)
 ***
 
 
-# 3. Last Update
+# 3. Latest
 
 Author: Lukas Lehner\
 Date: 7-24-2025
