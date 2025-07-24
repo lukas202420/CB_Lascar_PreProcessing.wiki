@@ -1,4 +1,4 @@
-# Instructions
+# 1. Instructions
 
 Please read through this instruction page completely and in order.
 
@@ -15,7 +15,7 @@ Good luck.
 ***
 
 
-## Navigating to Jupyter Lab
+## a. Navigating to Jupyter Lab
 
 Look 'Project Jupyter' up in your web browser and click on the home page.
 
@@ -26,7 +26,7 @@ On this page make sure that your kernel, in the top right hand corner of the int
 
 There will be folders and files that already exist in your server and displayed on the left hand side of the interface, leave these how they are.
 
-## The Scripts
+## b. The Scripts
 
 There are two scripts available: The Mergerer and the Processoror.
 
@@ -37,7 +37,7 @@ The file names are:
 
 Download them as raw files, they will be ready to use in Jupyter Lab right away.
 
-## Uploading the Scripts & Data
+## c. Uploading the Scripts & Data
 
 Return to the Jupyter Lab interface where you will:
 - Upload the two scripts in the highest directory ('/' a.k.a 'Jupyter Server Root/')
@@ -46,7 +46,7 @@ Return to the Jupyter Lab interface where you will:
 - Create a new folder in the same directory
 - Upload your LASCAR .csv/.txt files into the folder you just created
 
-## The Merger
+## d. The Merger
 
 The purpose of this script is to make the data of a specific station that is broken up over time into one continuous data file.
 It expects .csv/.txt files with at least a column denoting the date & time of each data point.
@@ -57,7 +57,7 @@ What you need to do:
 - You will see that a new folder will appear, this is were all your merged files will end up.
 - Repeat the process for each station that you would like to merge files for.
 
-## The Processor
+## e. The Processor
 
 The purpose of this script is to:
 1. Clean up your file to have standardized labels.
@@ -78,15 +78,15 @@ What you need to do:
 ***
 
 
-# Common Issues
+# 2. Common Issues
 
-## Kernel Doesn't Start/Interrupts/Crashes
+## a. Kernel Doesn't Start/Interrupts/Crashes
 There is a circle that is in three states on the top right hand side of the Jupyter Lab interface: green with a checkmark, red with an 'X', and grey/blue spinning. 
 1. The green checkmark means you're good to go. 
 2. The red with an 'X' means that the Kernel crashed and so you need to go into the Kernel settings in the very top taskbar and 'Restart Kernel'. 
 3. The grey/blue spinning loop is normal and is what will show every time you run a block of code. If the spinning loop remains for a longer time than expected, this can be for many reasons and the best option is to try restarting your kernel again. If this still does not work try opening Jupyter Lab in another browser (I have had trouble in Microsoft Edge for example).
 
-## .csv Formatting errors (eg. 'Key Error')
+## a. File Formatting errors (eg. 'Key Error')
 Make sure that all of your .csv files have the same structure and have the same labels for each column.\
 \
 Common issues can be that your .csv file has all variable data saved in the first column and separated by a comma. The scripts won't be able to handle this.\
@@ -99,7 +99,7 @@ Ex: Temperature (°C) --> Temperature (�C)
 ***
 
 
-# Last Update
+# 3. Last Update
 
 Author: Lukas Lehner\
 Date: 7-24-2025
