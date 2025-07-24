@@ -101,5 +101,5 @@ Ex: Temperature (°C) --> Temperature (�C)
 
 # Last Update
 
-Author: Lukas Lehner\n
+Author: Lukas Lehner\
 Date: 7-24-2025
