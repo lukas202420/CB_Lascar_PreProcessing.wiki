@@ -6,8 +6,8 @@ You will need to:
 - Navigate to Jupyter Lab
 - Download our Jupyter Lab Scripts
 - Upload the scripts and your data into the Jupyter Lab Server
-- Run the Mergerer (optional)
-- Run the Processoror
+- Run the Merger (optional)
+- Run the Processor
 
 Good luck.
 
@@ -44,32 +44,34 @@ Return to the Jupyter Lab interface where you will:
 - Open both scripts so that their contents appear in the middle of the screen
 - Now, make sure that your kernel, in the top right hand corner of the interface, is set to Python (Pyodide) and that a green check mark appears to the left hand side of it after a few seconds.
 - Create a new folder in the same directory
-- Upload your LASCAR .csv files into the folder you just created
+- Upload your LASCAR .csv/.txt files into the folder you just created
 
 ## The Merger
 
 The purpose of this script is to make the data of a specific station that is broken up over time into one continuous data file.
-It expects .csv files with at least a column denoting the date & time of each data point.
+It expects .csv/.txt files with at least a column denoting the date & time of each data point.
 
 What you need to do:
-- Start by following the instructions given in cell block #2 (> # Welcome to the Lahmas...)
+- Start by following the instructions given in cell block #2 (> # Welcome to the Lahmas...).
 - Now, from the first cell block, run each cell one by one.
 - You will see that a new folder will appear, this is were all your merged files will end up.
 - Repeat the process for each station that you would like to merge files for.
 
 ## The Processor
 
-The purpose of this script is to do three things:
-1. Clean up your .csv file to have standardized labels
-2. Correct for a common measuring error in LASCAR data where relative humidity reaches above 100%
-3. Plot average, minimum, and maximum monthly temperature and relative humidity based on the time window that you choose.
+The purpose of this script is to:
+1. Clean up your file to have standardized labels.
+2. Correct for a common measuring error in LASCAR data where relative humidity exceeds 100%.
+3. Plot average, minimum, and maximum weekly/monthly temperature and relative humidity based on a time window that you choose.
 
-You will end up with two folders. One will hold your processed .csv data files and the other will hold .png images of the plots.
+You will end up with two folders. One will hold processed .csv data files and the other will hold .png images of the plots.
 
 What you need to do:
-- Start by following the instructions given in cell block #2 (> # Welcome to the Lahmas...)
+- Start by following the instructions given in cell block #2 (> # Welcome to the Lahmas...).
 - To copy label names with special characters (eg. °C) right-click the file in and 'Open with' -> 'Editor' and copy paste the label name from the text.
 - Now, from the first cell block, run each cell one by one.
+- When prompted in the text below the last cell to input a window start time and end time, use the given formatting style.
+- When prompted in the text below the last cell to input a type of plot, use only lowercase and do not include quotation marks.
 - You will see that two new folders will appear, this is were all your processed files and plots will end up.
 
 
