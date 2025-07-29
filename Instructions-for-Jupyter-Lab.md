@@ -62,15 +62,15 @@ What you need to do:
 The purpose of this script is to:
 1. Clean up your file to have standardized labels.
 2. Correct for a common measuring error in LASCAR data where relative humidity exceeds 100%.
-3. Plot average, minimum, and maximum weekly/monthly temperature and relative humidity based on a time window that you choose.
+3. Plot hourly and average, minimum, and maximum daily/weekly/monthly temperature and relative humidity based on a time window that you choose.
 
 You will end up with two folders. One will hold processed .csv data files and the other will hold .png images of the plots.
 
 What you need to do:
-- Start by following the instructions given in cell block #2 (> # Welcome to the Lahmas...).
+- Start by following the instructions given in cell block #1 (> # Welcome to the Lahmas...).
 - To copy label names with special characters (eg. °C) right-click the file in and 'Open with' -> 'Editor' and copy paste the label name from the text.
 - Now, from the first cell block, run each cell one by one.
-- When prompted in the text below the last cell to input a window start time and end time, use the given formatting style.
+- When prompted in the text below the last cell to input a window start time and end time.
 - When prompted in the text below the last cell to input a type of plot, use only lowercase and do not include quotation marks.
 - You will see that two new folders will appear, this is were all your processed files and plots will end up.
 
