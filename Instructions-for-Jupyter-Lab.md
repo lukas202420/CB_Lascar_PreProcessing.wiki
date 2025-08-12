@@ -28,7 +28,7 @@ There will be folders and files that already exist in your server and displayed 
 
 ## b. The Scripts
 
-There are two scripts available: The Mergerer and the Processoror.
+There are two scripts available: The Merger and the Processor.
 
 You will find these in the repository under the folder named 'up2date'.
 The file names are:
@@ -40,9 +40,9 @@ Download them as raw files, they will be ready to use in Jupyter Lab right away.
 ## c. Uploading the Scripts & Data
 
 Return to the Jupyter Lab interface where you will:
-- Upload the two scripts in the highest directory ('/' a.k.a 'Jupyter Server Root/')
+- Upload the two scripts in the highest directory ('/' a.k.a 'Jupyter Server Root/'), this just means don't put them in a folder.
 - Open both scripts so that their contents appear in the middle of the screen
-- Now, make sure that your kernel, in the top right hand corner of the interface, is set to Python (Pyodide) and that a green check mark appears to the left hand side of it after a few seconds.
+- Now, make sure that your kernel, in the top right hand corner of the interface, is set to 'Python (Pyodide)' and that a green check mark appears to the left hand side of it after a few seconds.
 - Create a new folder in the same directory
 - Upload your LASCAR .csv/.txt files into the folder you just created
 
@@ -52,8 +52,8 @@ The purpose of this script is to make the data of a specific station that is bro
 It expects .csv/.txt files with at least a column denoting the date & time of each data point.
 
 What you need to do:
-- Start by following the instructions given in cell block #2 (> # Welcome to the Lahmas...).
-- Now, from the first cell block, run each cell one by one.
+- Start by following the instructions given in cell block #1 (> # Welcome to the Lahmas...).
+- Now, from the first cell block, run each cell one by one through to the end
 - You will see that a new folder will appear, this is were all your merged files will end up.
 - Repeat the process for each station that you would like to merge files for.
 
@@ -61,17 +61,16 @@ What you need to do:
 
 The purpose of this script is to:
 1. Clean up your file to have standardized labels.
-2. Correct for a common measuring error in LASCAR data where relative humidity exceeds 100%.
-3. Plot hourly and average, minimum, and maximum daily/weekly/monthly temperature and relative humidity based on a time window that you choose.
+2. Correct for a common measuring error in LASCAR data where relative humidity exceeds 100% and thus the dew point temperature is miscalculated.
+3. Create various plots of your choosing representing the input data and calculated statistics.
 
 You will end up with two folders. One will hold processed .csv data files and the other will hold .png images of the plots.
 
 What you need to do:
 - Start by following the instructions given in cell block #1 (> # Welcome to the Lahmas...).
 - To copy label names with special characters (eg. °C) right-click the file in and 'Open with' -> 'Editor' and copy paste the label name from the text.
-- Now, from the first cell block, run each cell one by one.
-- When prompted in the text below the last cell to input a window start time and end time.
-- When prompted in the text below the last cell to input a type of plot, use only lowercase and do not include quotation marks.
+- Now, from the first cell block, run each cell one by one through to the end.
+- When prompted in the text below the last cell to input a window start time and end time, us the given date-time format.
 - You will see that two new folders will appear, this is were all your processed files and plots will end up.
 
 
@@ -102,4 +101,4 @@ Ex: Temperature (°C) --> Temperature (�C)
 # 3. Latest
 
 Author: Lukas Lehner\
-Date: 7-24-2025
+Date: 08-12-2025
