@@ -99,3 +99,10 @@ A file explorer window with the name of Open, will pop up. *Note that sometimes 
 <img width="1200" height="350" alt="image" src="https://github.com/user-attachments/assets/ff7c7004-8d70-4bcf-801b-aa87fa7c9aac" />
 
 This process will have to be repeated for every file you want to include.
+
+---
+
+## Latest
+
+Author: Timothée Briand\
+Date: 08-12-2025
