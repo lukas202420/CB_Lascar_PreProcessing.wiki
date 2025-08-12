@@ -10,73 +10,59 @@ You can choose one of two options: using **Anaconda Navigator** (recommended) or
 
 ### Option 1: Using Anaconda Navigator (Recommended)
 
-1. **Download and Install Anaconda**
-   - Go to [Anaconda Navigator](https://www.anaconda.com/products/navigator)
-   - Click **Download Now**
-   - You may either **Register** or press **Skip Registration**
-   - Choose the **Distribution Installer** that matches your operating system (Windows, macOS, or Linux)
+1. Download and Install Anaconda
+   - Visit the Anaconda Navigator official website and download the software
+   - You may either 'Register' or press 'Skip Registration'
+   - Choose the 'Distribution Installer' that matches your operating system (Windows, macOS, or Linux)
    - Download and install it following the instructions provided
 
-2. **Install Spyder via Navigator**
-   - Launch **Anaconda Navigator**
-   - In the **Home** tab, locate **Spyder**
-   - If it's not already installed, click **Install**
+2. Install Spyder via Navigator
+   - Launch Anaconda Navigator
+   - In the 'Home' tab, locate Spyder
+   - If it is not already, install it
    - Once installed, check the version:
-     - The most recent version at the time of writing is **6.0.7**
-     - If yours is older, click the **gear icon** next to Spyder and select **Update Application**
+     - The most recent version at the time of writing is '6.0.7' (this will likely be newer when you're reading this)
+     - If yours is older smaller numbers, click the gear icon next to Spyder and select 'Update Application'
 
-3. **Launch Spyder**
-   - Click **Launch** from the Anaconda Navigator interface
+3. Install Required Packages
+   - Because the script uses external packages (e.g. 'numpy', 'pandas', 'matplotlib'), they must be installed in your environment
+     - You can open 'Anaconda Prompt' and type the following lines (you can put multiple packages at once separated by a space)
+    ```bash
+    conda install package-name
+    ```
+     - Or you can use the 'Environments' tab in Anaconda Navigator to search and install the packages
 
-4. **Run the Script**
-   - In Spyder, open your `.py` script (e.g., via File > Open)
-   - Click the green **Run** button or press `F5` to execute the script
+4. Launch Spyder
+   - Click 'Launch' from the Anaconda Navigator interface
+
+5. Run the Script
+   - In Spyder, open '!_spyder_lascar_merger-processor.py'
+   - Click the green 'Run' button or press 'F5' to execute the script
 
 ---
 
 ### Option 2: Using Spyder as a Standalone App
 
-1. **Download and Install Spyder**
-   - Go to [Spyder IDE – Download](https://www.spyder-ide.org/download)
-   - Click the **Download** button for your operating system (Windows, macOS, or Linux)
+1. Download and Install Spyder
+   - Visit the Spyder IDE official website and download the software
    - Follow the installation instructions provided
 
-2. **Launch Spyder**
+2. Launch Spyder
    - Open the Spyder app from your Applications folder or Start Menu
 
-3. **Install Required Packages (if needed)**
-   - If your script uses external packages (e.g. `numpy`, `pandas`, `matplotlib`) and they're not available, install them using `pip` (see instructions below)
-
-4. **Run the Script**
-   - In Spyder, open your `.py` script (e.g., via File > Open)
-   - Click the green **Run** button or press `F5` to execute
-
-
----
-
-### Package Requirements
-
-If your script requires specific Python packages (e.g. `numpy`, `matplotlib`, etc.), you may need to install them manually.
-
-- **If you're using Anaconda** (Option 1):  
-  Most common data science packages come preinstalled. If you get an error like `ModuleNotFoundError`, you can install missing packages by:
-  
-  - Opening **Anaconda Prompt** or **Terminal**, then running:
-    ```bash
-    conda install package-name
-    ```
-  - Or, using the **Environments** tab in Anaconda Navigator to search and install the package
-
-- **If you're using the Spyder standalone app** (Option 2):  
-  You'll need to install packages manually using `pip` from your system’s terminal or command prompt:
+3. Install Required Packages (if needed)
+   - Because the script uses external packages (e.g. 'numpy', 'pandas', 'matplotlib'), they must be installed in your environment using the 'pip' command
+   - You can put multiple packages at once separated by a space
   ```bash
   pip install package-name
   ```
 
+4. **Run the Script**
+   - In Spyder, open '!_spyder_lascar_merger-processor.py'
+   - Click the green 'Run' button or press 'F5' to execute
 
 
-Good luck.
-
+---
 
 ## Setting up the variables
 
@@ -92,11 +78,13 @@ You can do this by copying the variable names in your excel csv file and pasting
 
 `td_name=" "`
 
+---
+
 ## Running the script
 
 When running the python script, a prompt will appear in the console, asking you how many files you wish to merge.
 
-If your data is already in a single file, type 1. 
+If your data is already in a single file, type '1'. 
 
 If your data, for the same lascar, is in different csv file, type the number of files you want to merge together.
 
@@ -109,12 +97,3 @@ A file explorer window with the name of Open, will pop up. *Note that sometimes 
 <img width="1200" height="350" alt="image" src="https://github.com/user-attachments/assets/ff7c7004-8d70-4bcf-801b-aa87fa7c9aac" />
 
 This process will have to be repeated for every file you want to include.
-
-
-
-
-
-
-
-
-
