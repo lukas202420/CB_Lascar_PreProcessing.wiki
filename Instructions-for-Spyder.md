@@ -4,7 +4,9 @@ Please read through this instruction page completely and in order.
 
 ## To run the script
 
-You can choose one of two options: using **Anaconda Navigator** (recommended) or installing **Spyder** as a standalone app.
+You can choose one of two options: 
+   - Anaconda Navigator as a launcher
+   - Spyder as a standalone app
 
 ---
 
